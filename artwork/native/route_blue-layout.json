@@ -1,0 +1,117 @@
+{
+  "worldWidth": 1152,
+  "worldHeight": 640,
+  "curbIntercept": 626,
+  "lots": [
+    {
+      "lot": 1,
+      "subscriber": true,
+      "mailbox": {
+        "x": 146,
+        "lane": -16
+      },
+      "porch": {
+        "x": 128,
+        "lane": -29
+      }
+    },
+    {
+      "lot": 2,
+      "subscriber": true,
+      "mailbox": {
+        "x": 274,
+        "lane": -16
+      },
+      "porch": {
+        "x": 256,
+        "lane": -29
+      }
+    },
+    {
+      "lot": 3,
+      "subscriber": true,
+      "mailbox": {
+        "x": 402,
+        "lane": -16
+      },
+      "porch": {
+        "x": 384,
+        "lane": -29
+      }
+    },
+    {
+      "lot": 4,
+      "subscriber": false,
+      "mailbox": {
+        "x": 530,
+        "lane": -16
+      },
+      "porch": {
+        "x": 512,
+        "lane": -29
+      }
+    },
+    {
+      "lot": 5,
+      "subscriber": true,
+      "mailbox": {
+        "x": 658,
+        "lane": -16
+      },
+      "porch": {
+        "x": 640,
+        "lane": -29
+      }
+    },
+    {
+      "lot": 6,
+      "subscriber": false,
+      "mailbox": {
+        "x": 786,
+        "lane": -16
+      },
+      "porch": {
+        "x": 768,
+        "lane": -29
+      }
+    },
+    {
+      "lot": 7,
+      "subscriber": true,
+      "mailbox": {
+        "x": 914,
+        "lane": -16
+      },
+      "porch": {
+        "x": 896,
+        "lane": -29
+      }
+    },
+    {
+      "lot": 8,
+      "subscriber": true,
+      "mailbox": {
+        "x": 1042,
+        "lane": -16
+      },
+      "porch": {
+        "x": 1024,
+        "lane": -29
+      }
+    }
+  ],
+  "parkedCars": [
+    {
+      "x": 418,
+      "lane": 47,
+      "halfWidth": 13,
+      "halfLane": 4
+    },
+    {
+      "x": 930,
+      "lane": 47,
+      "halfWidth": 13,
+      "halfLane": 4
+    }
+  ]
+}
