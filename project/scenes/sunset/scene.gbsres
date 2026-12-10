@@ -1,0 +1,159 @@
+{
+  "_resourceType": "scene",
+  "id": "a9ef2b8d-659c-5f96-b9bd-36a24a855e31",
+  "_index": 3,
+  "type": "LOGO",
+  "name": "Sunset Palms",
+  "symbol": "scene_sunset",
+  "x": 205,
+  "y": 230,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "389bd95f-2dca-5cd5-8d14-7741cc881b88",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "70e3ae24-abb0-56ac-89ab-ff136e7a5006",
+    "60690b6a-baeb-5ffd-887c-205da625354e",
+    "e072626a-9a40-5519-b71f-5246b3eca0ac",
+    "9edc6f74-1d44-5a56-9520-e4ea965fd60b",
+    "daed593c-52d3-5dd4-a0d6-04bda5ebf93d",
+    "ad1e6d56-0a95-5f58-a171-7ad1c7547b46",
+    "c9ab6682-4aab-56aa-9216-ee167dc3a599",
+    "b359c4f4-9137-5326-bb63-62ea86623342"
+  ],
+  "spritePaletteIds": [],
+  "autoFadeSpeed": 1,
+  "script": [
+    {
+      "id": "1f08c2f1-f966-5919-b312-3584b3eb61ec",
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a",
+          "right",
+          "start"
+        ],
+        "override": true
+      },
+      "children": {
+        "true": [
+          {
+            "id": "cdec2e91-0a36-531e-a238-128994b15f8d",
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "204b539a-caf0-5974-ac18-1c99e9c20138",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 9
+              },
+              "direction": "up",
+              "fadeSpeed": "1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "9f066064-8133-5d64-9ea5-25bbe400a79f",
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "left"
+        ],
+        "override": true
+      },
+      "children": {
+        "true": [
+          {
+            "id": "05625ae5-a5d1-5070-99b4-fc7e3c788ca7",
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "97431e8f-8fbe-5334-b022-c8ce0e1cbdc5",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 9
+              },
+              "direction": "up",
+              "fadeSpeed": "1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "a90fd8c3-3e62-5b2e-9a42-6f8de953909f",
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "select"
+        ],
+        "override": true
+      },
+      "children": {
+        "true": [
+          {
+            "id": "4cd5241e-5c01-5f2e-b9e8-19075fd8ed73",
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "e47ee7c1-8e01-5106-a4d5-782937327a37",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 9
+              },
+              "direction": "up",
+              "fadeSpeed": "1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1aba6e5b-ba92-5bd8-b8a4-d15171cf8023",
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true
+      },
+      "children": {
+        "true": [
+          {
+            "id": "48489b9f-9806-59f5-8173-68de8854477e",
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "d0df9c38-3494-5ed9-8986-e0597f71f567",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 9
+              },
+              "direction": "up",
+              "fadeSpeed": "1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "00168+"
+}
