@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+/artifacts/
+/build/
+/save-states/
+
+# The release holds the ROM and editable ZIP. Keep its playtest captures in Git.
+/milestones/*
+!/milestones/v0.5-maple-morning/
+/milestones/v0.5-maple-morning/*
+!/milestones/v0.5-maple-morning/evidence/
