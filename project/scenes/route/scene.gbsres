@@ -1,0 +1,32 @@
+{
+  "_resourceType": "scene",
+  "id": "c369fbce-1e2e-5541-bcfe-e89eff320f8b",
+  "_index": 1,
+  "type": "MAPLE",
+  "name": "Monday on Maple Street",
+  "symbol": "scene_maple_route",
+  "x": 220,
+  "y": 0,
+  "width": 144,
+  "height": 80,
+  "backgroundId": "3535d3b2-c3c8-5897-9cb0-3d643e965f4a",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "bc7eae8a-c1b6-5c78-8b69-600891b89d43",
+    "dcdca907-669e-5800-ab76-a273396b5223",
+    "5422fb66-61d9-5812-ac0e-1adf0a49d5e2",
+    "4e88e6d8-5607-5c1c-b7ac-59385f8912e7",
+    "805d992f-3803-55d8-b106-1de09261b0e3",
+    "c6232f22-98a1-566f-8939-d2b74599d6e6",
+    "14de67f6-0c21-5fcd-b9cf-5ed0ba3f64e9",
+    "default-ui"
+  ],
+  "spritePaletteIds": [],
+  "autoFadeSpeed": 1,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "002d00+"
+}
