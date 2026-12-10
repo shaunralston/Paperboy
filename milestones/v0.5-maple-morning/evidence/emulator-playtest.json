@@ -1,0 +1,189 @@
+{
+  "rom_sha256": "16e550a0697c69f758e788cd79d96e49491432708ef2c709ef42c0391141a36d",
+  "framebuffer": [
+    160,
+    144
+  ],
+  "flags": {
+    "mailbox": {
+      "score": 150,
+      "tilting_frames": 7,
+      "final_state": "down"
+    },
+    "porch": {
+      "score": 100,
+      "tilting_frames": 7,
+      "final_state": "down"
+    },
+    "miss": {
+      "score": 0,
+      "tilting_frames": 0,
+      "final_state": "raised"
+    }
+  },
+  "dog": {
+    "straight": {
+      "crouch_frames": 32,
+      "lives_after_encounter": 2,
+      "crouch_rider_x": 290,
+      "collisions": 1,
+      "pause_freezes_motion": false
+    },
+    "brake": {
+      "crouch_frames": 32,
+      "lives_after_encounter": 3,
+      "crouch_rider_x": 290,
+      "collisions": 0,
+      "pause_freezes_motion": false
+    },
+    "steer": {
+      "crouch_frames": 32,
+      "lives_after_encounter": 3,
+      "crouch_rider_x": 290,
+      "collisions": 0,
+      "pause_freezes_motion": false
+    },
+    "steer-up": {
+      "crouch_frames": 32,
+      "lives_after_encounter": 3,
+      "crouch_rider_x": 267,
+      "collisions": 0,
+      "pause_freezes_motion": false
+    },
+    "straight-up": {
+      "crouch_frames": 32,
+      "lives_after_encounter": 2,
+      "crouch_rider_x": 267,
+      "collisions": 1,
+      "pause_freezes_motion": false
+    },
+    "straight-b": {
+      "crouch_frames": 32,
+      "lives_after_encounter": 2,
+      "crouch_rider_x": 302,
+      "collisions": 1,
+      "pause_freezes_motion": false
+    },
+    "pause": {
+      "crouch_frames": 31,
+      "lives_after_encounter": 2,
+      "crouch_rider_x": 291,
+      "collisions": 1,
+      "pause_freezes_motion": true
+    }
+  },
+  "campaign": {
+    "three_route_campaign": {
+      "frames": 4517,
+      "route_results_score_deliveries_misses_lives": {
+        "0": [
+          675,
+          6,
+          0,
+          3
+        ],
+        "1": [
+          1325,
+          6,
+          0,
+          1
+        ],
+        "2": [
+          2025,
+          6,
+          0,
+          2
+        ]
+      },
+      "raised_before_delivery_at_maple_lots": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "down_flags_at_maple_lots": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "closed_flags_changed": [],
+      "peak_oam_sprites_per_scanline": {
+        "0": 8,
+        "1": 10,
+        "2": 9
+      },
+      "game_ticks_per_lcd_frame": {
+        "1": 3611
+      },
+      "retries": 0
+    },
+    "sunset_game_over": {
+      "frames": 2951,
+      "route_results_score_deliveries_misses_lives": {
+        "0": [
+          675,
+          6,
+          0,
+          3
+        ]
+      },
+      "raised_before_delivery_at_maple_lots": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "down_flags_at_maple_lots": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "closed_flags_changed": [],
+      "peak_oam_sprites_per_scanline": {
+        "0": 8,
+        "1": 8
+      },
+      "game_ticks_per_lcd_frame": {
+        "1": 2489
+      },
+      "retries": 1
+    }
+  },
+  "maple_retry": {
+    "first_flag_raises_on_retry": true,
+    "can_score_again": true,
+    "dog_warns_again_frames": 32
+  },
+  "web_export": {
+    "sha256": "53f3339fce11bd463df853b4bf92c01cfeed0307fff509f936800da7efe79788",
+    "native_differences_at": [
+      "0x14e",
+      "0x14f",
+      "0x251",
+      "0x252",
+      "0x253",
+      "0x254"
+    ]
+  },
+  "duplicate_delivery": {
+    "score": 150,
+    "delivered": 1,
+    "hud": "ALREADY SERVED",
+    "flag_stays_down": true
+  },
+  "asset_budget": {
+    "maple_flag_background_tiles_bank_1": 7,
+    "route_sprite_tiles_8x8": 122,
+    "sprite_palettes": 5
+  }
+}
