@@ -1,0 +1,163 @@
+{
+  "_resourceType": "scene",
+  "id": "e47ee7c1-8e01-5106-a4d5-782937327a37",
+  "_index": 5,
+  "type": "ADVENTURE",
+  "name": "Diagonal Scroll Proof",
+  "symbol": "scene_proof",
+  "x": 615,
+  "y": 230,
+  "width": 60,
+  "height": 38,
+  "backgroundId": "327b8755-bb3a-5a38-ab89-8dde9ab564cf",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "4549c08d-c7a5-59b3-bb22-59c58e1f1912",
+    "4549c08d-c7a5-59b3-bb22-59c58e1f1912",
+    "4549c08d-c7a5-59b3-bb22-59c58e1f1912",
+    "4549c08d-c7a5-59b3-bb22-59c58e1f1912",
+    "4549c08d-c7a5-59b3-bb22-59c58e1f1912",
+    "4549c08d-c7a5-59b3-bb22-59c58e1f1912",
+    "4549c08d-c7a5-59b3-bb22-59c58e1f1912",
+    "4549c08d-c7a5-59b3-bb22-59c58e1f1912"
+  ],
+  "spritePaletteIds": [],
+  "autoFadeSpeed": 1,
+  "script": [
+    {
+      "id": "a7c188c6-42e5-5edd-bb04-cac4165cd18b",
+      "command": "EVENT_ACTOR_HIDE",
+      "args": {
+        "actorId": "player"
+      }
+    },
+    {
+      "id": "c28ee878-6f98-5591-a5c1-49078f04adef",
+      "command": "EVENT_CAMERA_SET_POSITION",
+      "args": {
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 160
+        },
+        "units": "pixels"
+      }
+    },
+    {
+      "id": "0bede98d-058b-5c86-add2-974b16510d35",
+      "command": "EVENT_LOOP_FOR",
+      "args": {
+        "variable": "0",
+        "from": {
+          "type": "number",
+          "value": 0
+        },
+        "to": {
+          "type": "number",
+          "value": 320
+        },
+        "comparison": "<=",
+        "operation": "+=",
+        "value": {
+          "type": "number",
+          "value": 1
+        }
+      },
+      "children": {
+        "true": [
+          {
+            "id": "a4c64bf1-edee-5ba3-b67c-51efa5bda900",
+            "command": "EVENT_IF_INPUT",
+            "args": {
+              "input": [
+                "b",
+                "start"
+              ],
+              "__disableElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "190342c1-dd32-5b96-af77-f7c6e815c531",
+                  "command": "EVENT_SWITCH_SCENE",
+                  "args": {
+                    "sceneId": "d0df9c38-3494-5ed9-8986-e0597f71f567",
+                    "x": {
+                      "type": "number",
+                      "value": 9
+                    },
+                    "y": {
+                      "type": "number",
+                      "value": 9
+                    },
+                    "direction": "up",
+                    "fadeSpeed": "1"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "678aaf5a-3a75-5e01-8ce3-9405182145a5",
+            "command": "EVENT_CAMERA_SET_POSITION",
+            "args": {
+              "x": {
+                "type": "variable",
+                "value": "0"
+              },
+              "y": {
+                "type": "sub",
+                "valueA": {
+                  "type": "number",
+                  "value": 160
+                },
+                "valueB": {
+                  "type": "div",
+                  "valueA": {
+                    "type": "variable",
+                    "value": "0"
+                  },
+                  "valueB": {
+                    "type": "number",
+                    "value": 2
+                  }
+                }
+              },
+              "units": "pixels"
+            }
+          },
+          {
+            "id": "9306e885-0e14-5e75-9491-8636b2cd1a3a",
+            "command": "EVENT_IDLE",
+            "args": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "2e223838-3957-5b63-b679-433b0c5e6907",
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "d0df9c38-3494-5ed9-8986-e0597f71f567",
+        "x": {
+          "type": "number",
+          "value": 9
+        },
+        "y": {
+          "type": "number",
+          "value": 9
+        },
+        "direction": "up",
+        "fadeSpeed": "1"
+      }
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "008e8+"
+}
