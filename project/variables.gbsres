@@ -1,0 +1,11 @@
+{
+  "_resourceType": "variables",
+  "variables": [
+    {
+      "id": "0",
+      "name": "Camera Travel (pixels)",
+      "symbol": "var_camera_travel"
+    }
+  ],
+  "constants": []
+}
