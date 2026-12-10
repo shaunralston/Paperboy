@@ -1,0 +1,32 @@
+{
+  "_resourceType": "scene",
+  "id": "a7d03f61-9d7f-5c40-a53e-883c38b89c72",
+  "_index": 6,
+  "type": "MAPLE",
+  "name": "Sunset Palms Route",
+  "symbol": "scene_routesunset",
+  "x": 1440,
+  "y": 0,
+  "width": 144,
+  "height": 80,
+  "backgroundId": "9cadf064-ea7d-5a4e-9382-c7f178c8e62a",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "949edaa8-6f81-52ac-a2a7-3d3902bc056e",
+    "613359e1-9b76-52e6-857d-6de3713060b9",
+    "097661dd-ed1a-5a0d-b709-31902a131275",
+    "abda0275-201a-5afa-ad95-8be7a4847091",
+    "1406d430-fdf3-5000-9ffa-4858bcb21bd8",
+    "2207947f-9031-53b9-9634-808b37e76e15",
+    "63579dcf-2869-59fb-98ac-85a2a0603e90",
+    "default-ui"
+  ],
+  "spritePaletteIds": [],
+  "autoFadeSpeed": 1,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "002d00+"
+}
