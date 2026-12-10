@@ -1,0 +1,159 @@
+{
+  "_resourceType": "scene",
+  "id": "97431e8f-8fbe-5334-b022-c8ce0e1cbdc5",
+  "_index": 2,
+  "type": "LOGO",
+  "name": "Maple Morning",
+  "symbol": "scene_maple",
+  "x": 0,
+  "y": 230,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "c1f5833d-cc29-5180-ab33-378880380577",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "9498801b-7ae7-594d-8289-df379b55f543",
+    "207d36fe-b486-506a-b832-62d7a48b6b8d",
+    "17a37de1-7e58-5698-b4a1-e96aead84278",
+    "385786d1-dcca-53ad-bbcc-af5569f97f38",
+    "1ef58fe8-27fd-5c94-866b-0b8c5f2834b6",
+    "c84b9b59-982a-586c-9d6e-68979faf4284",
+    "90a8878a-85d2-5e40-b47b-43b4c57e831b",
+    "90a8878a-85d2-5e40-b47b-43b4c57e831b"
+  ],
+  "spritePaletteIds": [],
+  "autoFadeSpeed": 1,
+  "script": [
+    {
+      "id": "2ff3f554-2672-5d82-b1f2-73f5b6797524",
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "a",
+          "right",
+          "start"
+        ],
+        "override": true
+      },
+      "children": {
+        "true": [
+          {
+            "id": "537eb426-64c0-5dc8-91c8-d89bafa5fd75",
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "a9ef2b8d-659c-5f96-b9bd-36a24a855e31",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 9
+              },
+              "direction": "up",
+              "fadeSpeed": "1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "73309bfa-ad55-5877-a484-2e0a5836fcaa",
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "left"
+        ],
+        "override": true
+      },
+      "children": {
+        "true": [
+          {
+            "id": "eeb254bd-4e6a-5cfb-817f-dd14e0190734",
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "d0df9c38-3494-5ed9-8986-e0597f71f567",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 9
+              },
+              "direction": "up",
+              "fadeSpeed": "1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "5cb18d04-f3ad-587f-9ea5-24a97193459b",
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "select"
+        ],
+        "override": true
+      },
+      "children": {
+        "true": [
+          {
+            "id": "bee0fb70-9be4-5f6f-9621-f69c7160352d",
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "e47ee7c1-8e01-5106-a4d5-782937327a37",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 9
+              },
+              "direction": "up",
+              "fadeSpeed": "1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "4fd4960a-f5ed-586d-8093-660ac4bbfe5f",
+      "command": "EVENT_SET_INPUT_SCRIPT",
+      "args": {
+        "input": [
+          "b"
+        ],
+        "override": true
+      },
+      "children": {
+        "true": [
+          {
+            "id": "3441ad67-0b81-5a87-af75-98c9b7e998c3",
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "d0df9c38-3494-5ed9-8986-e0597f71f567",
+              "x": {
+                "type": "number",
+                "value": 9
+              },
+              "y": {
+                "type": "number",
+                "value": 9
+              },
+              "direction": "up",
+              "fadeSpeed": "1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "00168+"
+}
