@@ -1,0 +1,9 @@
+{
+  "version": "4.3.0-e1",
+  "sceneTypes": [{
+    "key": "MAPLE",
+    "label": "Paper delivery route",
+    "files": ["include/states/maple.h", "src/states/maple.c"],
+    "collisionTiles": []
+  }]
+}
