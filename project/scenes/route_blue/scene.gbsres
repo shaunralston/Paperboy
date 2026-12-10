@@ -1,0 +1,32 @@
+{
+  "_resourceType": "scene",
+  "id": "833647fa-9b73-58e3-8a21-f7a3f0dcd5c6",
+  "_index": 7,
+  "type": "MAPLE",
+  "name": "Blue Hour Route",
+  "symbol": "scene_routeblue",
+  "x": 2660,
+  "y": 0,
+  "width": 144,
+  "height": 80,
+  "backgroundId": "16affe7a-e06e-56a4-9dff-36d7e368bfa6",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "82c42fe5-4309-5a00-8967-97162b4f844f",
+    "c8d39414-8b34-5cf8-a996-d0efde085c39",
+    "1ba84bfb-ad67-587d-b50a-4cf05c386f8c",
+    "c8de644a-75e8-5455-8e3a-4a2e2e7b3eda",
+    "d1e80f69-d104-5cd4-a879-452cf99456fe",
+    "1f7ebec8-a673-5f45-a1c4-0e07fe8f0d6a",
+    "5383788d-d1b2-5c19-88be-13378f87f350",
+    "default-ui"
+  ],
+  "spritePaletteIds": [],
+  "autoFadeSpeed": 1,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "002d00+"
+}
