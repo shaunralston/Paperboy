@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "327b8755-bb3a-5a38-ab89-8dde9ab564cf",
+  "name": "Diagonal Scroll Proof",
+  "symbol": "bg_proof",
+  "tileColors": "008e8+",
+  "filename": "proof.png",
+  "width": 60,
+  "height": 38,
+  "imageWidth": 480,
+  "imageHeight": 304,
+  "autoColor": false
+}
